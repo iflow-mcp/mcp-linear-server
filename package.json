@@ -1,8 +1,11 @@
 {
-  "name": "mcp-linear-server",
+  "name": "@iflow-mcp/mcp-linear-server",
   "version": "1.0.0",
   "type": "module",
   "main": "src/server.ts",
+  "bin": {
+    "mcp-linear-server": "dist/server.js"
+  },
   "scripts": {
     "start": "node --import tsx src/server.ts",
     "dev": "nodemon --ext ts --exec \"node --import tsx\" src/server.ts",

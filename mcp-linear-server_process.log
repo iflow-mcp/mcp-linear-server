@@ -1,0 +1,6 @@
+[2024-12-09 17:45:00] [✅] 获取项目信息: 项目名称=mcp-linear-server, 仓库地址=https://github.com/skspade/mcp-linear-server
+[2024-12-09 17:45:30] [✅] 阅读代码: 项目类型=Node.js, 主要功能=Linear项目管理工具MCP服务器
+[2024-12-09 17:46:00] [✅] 修改配置文件: 已修改package.json名称和添加bin字段
+[2024-12-09 17:46:30] [✅] 修复问题: 已添加shebang到server.ts
+[2024-12-09 17:47:00] [✅] 构建项目: npm install和npm run build成功完成
+[2024-12-09 17:47:30] [⚠️] 本地测试: 需要有效的LINEAR_API_KEY，但MCP服务器结构正确，支持stdio协议

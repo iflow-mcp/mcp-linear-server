@@ -1,3 +1,5 @@
+#!/usr/bin/env node
+
 import dotenv from 'dotenv';
 import {McpServer} from '@modelcontextprotocol/sdk/server/mcp.js';
 import {connectToTransport, createTransport} from './server/transport.js';
